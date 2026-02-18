@@ -4,8 +4,9 @@ import { ref } from 'vue'
 const bio = ref({
   name: 'Carlos Garcia',
   avatar: 'https://api.dicebear.com/9.x/micah/svg?seed=CarlosG',
-  about: 'I am a passionate fullstack developer with experience building modern web applications.',
-  skills: ['Vue.js', 'React', 'Typescript', 'Node.js', 'Tailwind CSS'],
+  about:
+    'I am a passionate student who is ready to learn as much as possible in both school and my career. I hope this ambition opens up more opportunities later in the futre.',
+  skills: ['AWS', 'Artificial Intelligence', 'Electrician', 'Cybersecurity', 'Computer Hardware'],
   email: 'cgarc657@southtexascollege.edu',
   location: 'San Juan, Tx',
 })
