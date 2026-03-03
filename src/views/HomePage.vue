@@ -28,6 +28,13 @@ const profile = ref({
       icon: 'calculator',
       description: 'Check out this expense splitter',
     },
+    {
+      id: 4,
+      title: 'Anime Roulette Machine',
+      url: 'https://anime-roulette-machine.expense-splitter-vue.workers.dev/',
+      icon: 'star',
+      description: 'Check out this random anime roulette machine !',
+    },
   ],
 })
 </script>
